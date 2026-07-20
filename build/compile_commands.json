@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_data.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_data.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_data.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_data.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_rules.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_rules.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_rules.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_rules.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_pipeline.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_pipeline.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_pipeline.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_pipeline.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_io.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_io.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_io.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_io.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_input.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_input.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_input.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_input.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_sensors.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_sensors.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_sensors.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_sensors.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog_core.dir/src/astralog_system_initializer.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_system_initializer.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/astralog_system_initializer.cpp",
+  "output": "CMakeFiles/astralog_core.dir/src/astralog_system_initializer.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog-seq.dir/src/main.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/main.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/main.cpp",
+  "output": "CMakeFiles/astralog-seq.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/sz/Desktop/Mi/Software4HPC/astralog/build",
+  "command": "/usr/bin/clang++  -I/Users/sz/Desktop/Mi/Software4HPC/astralog/include -isystem /opt/homebrew/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -std=gnu++2b -arch arm64 -Xclang -fopenmp -o CMakeFiles/astralog-omp.dir/src/main_omp.cpp.o -c /Users/sz/Desktop/Mi/Software4HPC/astralog/src/main_omp.cpp",
+  "file": "/Users/sz/Desktop/Mi/Software4HPC/astralog/src/main_omp.cpp",
+  "output": "CMakeFiles/astralog-omp.dir/src/main_omp.cpp.o"
+}
+]

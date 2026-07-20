@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="400" viewBox="0 0 620 400">
+  <rect width="620" height="400" fill="white"/>
+  <line x1="68" y1="301.85" x2="442" y2="301.85" stroke="#aaaaaa" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="68" y1="244.92" x2="442" y2="244.92" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="4 3"/>
+  <line x1="68" y1="188.00" x2="442" y2="188.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="4 3"/>
+  <line x1="68" y1="131.08" x2="442" y2="131.08" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="4 3"/>
+  <line x1="68" y1="74.15" x2="442" y2="74.15" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="4 3"/>
+  <line x1="68" y1="40" x2="68" y2="336" stroke="#333" stroke-width="1.5"/>
+  <line x1="68" y1="336" x2="442" y2="336" stroke="#333" stroke-width="1.5"/>
+  <line x1="68.00" y1="336" x2="68.00" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="68.00" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">1</text>
+  <line x1="142.80" y1="336" x2="142.80" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="142.80" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">2</text>
+  <line x1="217.60" y1="336" x2="217.60" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="217.60" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">3</text>
+  <line x1="292.40" y1="336" x2="292.40" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="292.40" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">4</text>
+  <line x1="367.20" y1="336" x2="367.20" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="367.20" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">6</text>
+  <line x1="442.00" y1="336" x2="442.00" y2="341" stroke="#333" stroke-width="1.2"/>
+  <text x="442.00" y="355" text-anchor="middle" font-family="monospace" font-size="12" fill="#333">12</text>
+  <line x1="63" y1="301.85" x2="68" y2="301.85" stroke="#333" stroke-width="1.2"/>
+  <text x="59" y="305.85" text-anchor="end" font-family="monospace" font-size="11" fill="#333">1.00×</text>
+  <line x1="63" y1="244.92" x2="68" y2="244.92" stroke="#333" stroke-width="1.2"/>
+  <text x="59" y="248.92" text-anchor="end" font-family="monospace" font-size="11" fill="#333">1.25×</text>
+  <line x1="63" y1="188.00" x2="68" y2="188.00" stroke="#333" stroke-width="1.2"/>
+  <text x="59" y="192.00" text-anchor="end" font-family="monospace" font-size="11" fill="#333">1.50×</text>
+  <line x1="63" y1="131.08" x2="68" y2="131.08" stroke="#333" stroke-width="1.2"/>
+  <text x="59" y="135.08" text-anchor="end" font-family="monospace" font-size="11" fill="#333">1.75×</text>
+  <line x1="63" y1="74.15" x2="68" y2="74.15" stroke="#333" stroke-width="1.2"/>
+  <text x="59" y="78.15" text-anchor="end" font-family="monospace" font-size="11" fill="#333">2.00×</text>
+  <text x="255.00" y="390" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444">Threads (OMP_NUM_THREADS)</text>
+  <text x="14" y="188.00" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444" transform="rotate(-90,14,188.00)">Speedup over sequential</text>
+  <text x="255.00" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">AstraLog — Speedup vs. Thread Count  (i7-8700K)</text>
+  <path d="M 68.00,313.83 L 142.80,246.89 L 217.60,201.66 L 292.40,156.95 L 367.20,119.69 L 442.00,156.95" fill="none" stroke="#4e79a7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="68.00" cy="313.83" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <circle cx="142.80" cy="246.89" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <circle cx="217.60" cy="201.66" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <circle cx="292.40" cy="156.95" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <circle cx="367.20" cy="119.69" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <circle cx="442.00" cy="156.95" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <path d="M 68.00,310.58 L 142.80,222.68 L 217.60,163.67 L 292.40,145.63 L 367.20,105.72 L 442.00,99.33" fill="none" stroke="#f28e2b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="68.00" cy="310.58" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <circle cx="142.80" cy="222.68" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <circle cx="217.60" cy="163.67" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <circle cx="292.40" cy="145.63" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <circle cx="367.20" cy="105.72" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <circle cx="442.00" cy="99.33" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <path d="M 68.00,300.73 L 142.80,215.14 L 217.60,154.37 L 292.40,125.51 L 367.20,91.64 L 442.00,89.15" fill="none" stroke="#59a14f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="68.00" cy="300.73" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <circle cx="142.80" cy="215.14" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <circle cx="217.60" cy="154.37" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <circle cx="292.40" cy="125.51" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <circle cx="367.20" cy="91.64" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <circle cx="442.00" cy="89.15" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <line x1="72" y1="301.85" x2="438" y2="301.85" stroke="#888" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="446" y="305.85" font-family="sans-serif" font-size="10" fill="#888">seq</text>
+  <line x1="460" y1="70" x2="484" y2="70" stroke="#4e79a7" stroke-width="2.2"/>
+  <circle cx="472" cy="70" r="4.2" fill="#4e79a7" stroke="white" stroke-width="1.4"/>
+  <text x="490" y="74" font-family="sans-serif" font-size="11.5" fill="#333">small  (10 k rows)</text>
+  <line x1="460" y1="104" x2="484" y2="104" stroke="#f28e2b" stroke-width="2.2"/>
+  <circle cx="472" cy="104" r="4.2" fill="#f28e2b" stroke="white" stroke-width="1.4"/>
+  <text x="490" y="108" font-family="sans-serif" font-size="11.5" fill="#333">medium (100 k rows)</text>
+  <line x1="460" y1="138" x2="484" y2="138" stroke="#59a14f" stroke-width="2.2"/>
+  <circle cx="472" cy="138" r="4.2" fill="#59a14f" stroke="white" stroke-width="1.4"/>
+  <text x="490" y="142" font-family="sans-serif" font-size="11.5" fill="#333">large  (1 M rows)</text>
+</svg>

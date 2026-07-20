@@ -1,0 +1,1 @@
+/usr/bin/clang++ -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -DCMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/opt/libomp/lib -lomp -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/libomp/lib -lomp "CMakeFiles/astralog-seq.dir/src/main.cpp.o" -o astralog-seq  libastralog_core.a /opt/homebrew/opt/libomp/lib/libomp.dylib

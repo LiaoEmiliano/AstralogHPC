@@ -1,0 +1,5 @@
+/Users/sz/Desktop/Mi/Software4HPC/astralog/build/CMakeFiles/astralog_core.dir
+/Users/sz/Desktop/Mi/Software4HPC/astralog/build/CMakeFiles/astralog-seq.dir
+/Users/sz/Desktop/Mi/Software4HPC/astralog/build/CMakeFiles/astralog-omp.dir
+/Users/sz/Desktop/Mi/Software4HPC/astralog/build/CMakeFiles/edit_cache.dir
+/Users/sz/Desktop/Mi/Software4HPC/astralog/build/CMakeFiles/rebuild_cache.dir

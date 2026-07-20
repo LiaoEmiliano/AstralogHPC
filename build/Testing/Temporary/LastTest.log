@@ -1,0 +1,2433 @@
+Start testing: Jul 01 18:47 CEST
+----------------------------------------------------------
+1/90 Testing: MeasurementFromJson.ValidPacketIsParsed
+1/90 Test: MeasurementFromJson.ValidPacketIsParsed
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.ValidPacketIsParsed" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.ValidPacketIsParsed" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.ValidPacketIsParsed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.ValidPacketIsParsed
+[       OK ] MeasurementFromJson.ValidPacketIsParsed (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.ValidPacketIsParsed" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.ValidPacketIsParsed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/90 Testing: MeasurementFromJson.IntegerValueIsAccepted
+2/90 Test: MeasurementFromJson.IntegerValueIsAccepted
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.IntegerValueIsAccepted" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.IntegerValueIsAccepted" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.IntegerValueIsAccepted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.IntegerValueIsAccepted
+[       OK ] MeasurementFromJson.IntegerValueIsAccepted (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.IntegerValueIsAccepted" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.IntegerValueIsAccepted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/90 Testing: MeasurementFromJson.MissingMandatoryFieldIsRejected
+3/90 Test: MeasurementFromJson.MissingMandatoryFieldIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.MissingMandatoryFieldIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.MissingMandatoryFieldIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.MissingMandatoryFieldIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.MissingMandatoryFieldIsRejected
+[       OK ] MeasurementFromJson.MissingMandatoryFieldIsRejected (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.MissingMandatoryFieldIsRejected" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.MissingMandatoryFieldIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/90 Testing: MeasurementFromJson.NonNumericValueIsRejected
+4/90 Test: MeasurementFromJson.NonNumericValueIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.NonNumericValueIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.NonNumericValueIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.NonNumericValueIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.NonNumericValueIsRejected
+[       OK ] MeasurementFromJson.NonNumericValueIsRejected (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.NonNumericValueIsRejected" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.NonNumericValueIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/90 Testing: MeasurementFromJson.NonStringSensorIdIsRejected
+5/90 Test: MeasurementFromJson.NonStringSensorIdIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.NonStringSensorIdIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.NonStringSensorIdIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.NonStringSensorIdIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.NonStringSensorIdIsRejected
+[       OK ] MeasurementFromJson.NonStringSensorIdIsRejected (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.NonStringSensorIdIsRejected" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.NonStringSensorIdIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/90 Testing: MeasurementFromJson.EmptyMandatoryStringIsRejected
+6/90 Test: MeasurementFromJson.EmptyMandatoryStringIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementFromJson.EmptyMandatoryStringIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementFromJson.EmptyMandatoryStringIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementFromJson.EmptyMandatoryStringIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementFromJson
+[ RUN      ] MeasurementFromJson.EmptyMandatoryStringIsRejected
+[       OK ] MeasurementFromJson.EmptyMandatoryStringIsRejected (0 ms)
+[----------] 1 test from MeasurementFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementFromJson.EmptyMandatoryStringIsRejected" end time: Jul 01 18:47 CEST
+"MeasurementFromJson.EmptyMandatoryStringIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/90 Testing: MeasurementIsValid.FullyPopulatedIsValid
+7/90 Test: MeasurementIsValid.FullyPopulatedIsValid
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementIsValid.FullyPopulatedIsValid" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementIsValid.FullyPopulatedIsValid" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementIsValid.FullyPopulatedIsValid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementIsValid
+[ RUN      ] MeasurementIsValid.FullyPopulatedIsValid
+[       OK ] MeasurementIsValid.FullyPopulatedIsValid (0 ms)
+[----------] 1 test from MeasurementIsValid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementIsValid.FullyPopulatedIsValid" end time: Jul 01 18:47 CEST
+"MeasurementIsValid.FullyPopulatedIsValid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/90 Testing: MeasurementIsValid.EmptyFieldsAreInvalid
+8/90 Test: MeasurementIsValid.EmptyFieldsAreInvalid
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementIsValid.EmptyFieldsAreInvalid" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementIsValid.EmptyFieldsAreInvalid" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementIsValid.EmptyFieldsAreInvalid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementIsValid
+[ RUN      ] MeasurementIsValid.EmptyFieldsAreInvalid
+[       OK ] MeasurementIsValid.EmptyFieldsAreInvalid (0 ms)
+[----------] 1 test from MeasurementIsValid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementIsValid.EmptyFieldsAreInvalid" end time: Jul 01 18:47 CEST
+"MeasurementIsValid.EmptyFieldsAreInvalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/90 Testing: MeasurementBatch.DefaultIsEmpty
+9/90 Test: MeasurementBatch.DefaultIsEmpty
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementBatch.DefaultIsEmpty" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementBatch.DefaultIsEmpty" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementBatch.DefaultIsEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementBatch
+[ RUN      ] MeasurementBatch.DefaultIsEmpty
+[       OK ] MeasurementBatch.DefaultIsEmpty (0 ms)
+[----------] 1 test from MeasurementBatch (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementBatch.DefaultIsEmpty" end time: Jul 01 18:47 CEST
+"MeasurementBatch.DefaultIsEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/90 Testing: MeasurementBatch.AddStoresColumnsInOrder
+10/90 Test: MeasurementBatch.AddStoresColumnsInOrder
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementBatch.AddStoresColumnsInOrder" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementBatch.AddStoresColumnsInOrder" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementBatch.AddStoresColumnsInOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementBatch
+[ RUN      ] MeasurementBatch.AddStoresColumnsInOrder
+[       OK ] MeasurementBatch.AddStoresColumnsInOrder (0 ms)
+[----------] 1 test from MeasurementBatch (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementBatch.AddStoresColumnsInOrder" end time: Jul 01 18:47 CEST
+"MeasurementBatch.AddStoresColumnsInOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/90 Testing: MeasurementBatch.IsFullRespectsCapacity
+11/90 Test: MeasurementBatch.IsFullRespectsCapacity
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementBatch.IsFullRespectsCapacity" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementBatch.IsFullRespectsCapacity" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementBatch.IsFullRespectsCapacity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementBatch
+[ RUN      ] MeasurementBatch.IsFullRespectsCapacity
+[       OK ] MeasurementBatch.IsFullRespectsCapacity (0 ms)
+[----------] 1 test from MeasurementBatch (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementBatch.IsFullRespectsCapacity" end time: Jul 01 18:47 CEST
+"MeasurementBatch.IsFullRespectsCapacity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/90 Testing: MeasurementBatch.ClearResetsState
+12/90 Test: MeasurementBatch.ClearResetsState
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=MeasurementBatch.ClearResetsState" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"MeasurementBatch.ClearResetsState" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = MeasurementBatch.ClearResetsState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MeasurementBatch
+[ RUN      ] MeasurementBatch.ClearResetsState
+[       OK ] MeasurementBatch.ClearResetsState (0 ms)
+[----------] 1 test from MeasurementBatch (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementBatch.ClearResetsState" end time: Jul 01 18:47 CEST
+"MeasurementBatch.ClearResetsState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/90 Testing: IoSinkTest.CsvSinkWritesAggregatedNominalLine
+13/90 Test: IoSinkTest.CsvSinkWritesAggregatedNominalLine
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.CsvSinkWritesAggregatedNominalLine" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.CsvSinkWritesAggregatedNominalLine" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.CsvSinkWritesAggregatedNominalLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.CsvSinkWritesAggregatedNominalLine
+[       OK ] IoSinkTest.CsvSinkWritesAggregatedNominalLine (1 ms)
+[----------] 1 test from IoSinkTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.CsvSinkWritesAggregatedNominalLine" end time: Jul 01 18:47 CEST
+"IoSinkTest.CsvSinkWritesAggregatedNominalLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/90 Testing: IoSinkTest.CsvSinkWritesSingleSensorNominalLine
+14/90 Test: IoSinkTest.CsvSinkWritesSingleSensorNominalLine
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.CsvSinkWritesSingleSensorNominalLine" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.CsvSinkWritesSingleSensorNominalLine" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.CsvSinkWritesSingleSensorNominalLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.CsvSinkWritesSingleSensorNominalLine
+[       OK ] IoSinkTest.CsvSinkWritesSingleSensorNominalLine (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.CsvSinkWritesSingleSensorNominalLine" end time: Jul 01 18:47 CEST
+"IoSinkTest.CsvSinkWritesSingleSensorNominalLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/90 Testing: IoSinkTest.CsvSinkAppendsAcrossFlushes
+15/90 Test: IoSinkTest.CsvSinkAppendsAcrossFlushes
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.CsvSinkAppendsAcrossFlushes" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.CsvSinkAppendsAcrossFlushes" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.CsvSinkAppendsAcrossFlushes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.CsvSinkAppendsAcrossFlushes
+[       OK ] IoSinkTest.CsvSinkAppendsAcrossFlushes (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.CsvSinkAppendsAcrossFlushes" end time: Jul 01 18:47 CEST
+"IoSinkTest.CsvSinkAppendsAcrossFlushes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/90 Testing: IoSinkTest.LogSinkWritesAnomalyLineWithPriority
+16/90 Test: IoSinkTest.LogSinkWritesAnomalyLineWithPriority
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.LogSinkWritesAnomalyLineWithPriority" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.LogSinkWritesAnomalyLineWithPriority" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.LogSinkWritesAnomalyLineWithPriority
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.LogSinkWritesAnomalyLineWithPriority
+[       OK ] IoSinkTest.LogSinkWritesAnomalyLineWithPriority (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.LogSinkWritesAnomalyLineWithPriority" end time: Jul 01 18:47 CEST
+"IoSinkTest.LogSinkWritesAnomalyLineWithPriority" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/90 Testing: IoSinkTest.LogSinkWritesCorrelationAnomalyLine
+17/90 Test: IoSinkTest.LogSinkWritesCorrelationAnomalyLine
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.LogSinkWritesCorrelationAnomalyLine" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.LogSinkWritesCorrelationAnomalyLine" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.LogSinkWritesCorrelationAnomalyLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.LogSinkWritesCorrelationAnomalyLine
+[       OK ] IoSinkTest.LogSinkWritesCorrelationAnomalyLine (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.LogSinkWritesCorrelationAnomalyLine" end time: Jul 01 18:47 CEST
+"IoSinkTest.LogSinkWritesCorrelationAnomalyLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/90 Testing: IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule
+18/90 Test: IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule
+[       OK ] IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule" end time: Jul 01 18:47 CEST
+"IoSinkTest.LogSinkDeduplicatesSameTimestampAndRule" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/90 Testing: IoSinkTest.LogSinkIgnoresNominal
+19/90 Test: IoSinkTest.LogSinkIgnoresNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.LogSinkIgnoresNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.LogSinkIgnoresNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.LogSinkIgnoresNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.LogSinkIgnoresNominal
+[       OK ] IoSinkTest.LogSinkIgnoresNominal (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.LogSinkIgnoresNominal" end time: Jul 01 18:47 CEST
+"IoSinkTest.LogSinkIgnoresNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/90 Testing: IoSinkTest.FlushOnEmptyBufferDoesNotThrow
+20/90 Test: IoSinkTest.FlushOnEmptyBufferDoesNotThrow
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=IoSinkTest.FlushOnEmptyBufferDoesNotThrow" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"IoSinkTest.FlushOnEmptyBufferDoesNotThrow" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IoSinkTest.FlushOnEmptyBufferDoesNotThrow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IoSinkTest
+[ RUN      ] IoSinkTest.FlushOnEmptyBufferDoesNotThrow
+[       OK ] IoSinkTest.FlushOnEmptyBufferDoesNotThrow (0 ms)
+[----------] 1 test from IoSinkTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IoSinkTest.FlushOnEmptyBufferDoesNotThrow" end time: Jul 01 18:47 CEST
+"IoSinkTest.FlushOnEmptyBufferDoesNotThrow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/90 Testing: InputSourceTest.CsvSkipsHeaderAndParsesRows
+21/90 Test: InputSourceTest.CsvSkipsHeaderAndParsesRows
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.CsvSkipsHeaderAndParsesRows" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.CsvSkipsHeaderAndParsesRows" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.CsvSkipsHeaderAndParsesRows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.CsvSkipsHeaderAndParsesRows
+[       OK ] InputSourceTest.CsvSkipsHeaderAndParsesRows (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.CsvSkipsHeaderAndParsesRows" end time: Jul 01 18:47 CEST
+"InputSourceTest.CsvSkipsHeaderAndParsesRows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/90 Testing: InputSourceTest.CsvKeepsNonNumericValueAsString
+22/90 Test: InputSourceTest.CsvKeepsNonNumericValueAsString
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.CsvKeepsNonNumericValueAsString" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.CsvKeepsNonNumericValueAsString" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.CsvKeepsNonNumericValueAsString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.CsvKeepsNonNumericValueAsString
+[       OK ] InputSourceTest.CsvKeepsNonNumericValueAsString (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.CsvKeepsNonNumericValueAsString" end time: Jul 01 18:47 CEST
+"InputSourceTest.CsvKeepsNonNumericValueAsString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/90 Testing: InputSourceTest.CsvShortRowOmitsMissingFields
+23/90 Test: InputSourceTest.CsvShortRowOmitsMissingFields
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.CsvShortRowOmitsMissingFields" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.CsvShortRowOmitsMissingFields" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.CsvShortRowOmitsMissingFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.CsvShortRowOmitsMissingFields
+[       OK ] InputSourceTest.CsvShortRowOmitsMissingFields (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.CsvShortRowOmitsMissingFields" end time: Jul 01 18:47 CEST
+"InputSourceTest.CsvShortRowOmitsMissingFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/90 Testing: InputSourceTest.CsvSkipsBlankLines
+24/90 Test: InputSourceTest.CsvSkipsBlankLines
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.CsvSkipsBlankLines" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.CsvSkipsBlankLines" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.CsvSkipsBlankLines
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.CsvSkipsBlankLines
+[       OK ] InputSourceTest.CsvSkipsBlankLines (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.CsvSkipsBlankLines" end time: Jul 01 18:47 CEST
+"InputSourceTest.CsvSkipsBlankLines" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/90 Testing: InputSourceTest.MissingFileYieldsNoPackets
+25/90 Test: InputSourceTest.MissingFileYieldsNoPackets
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.MissingFileYieldsNoPackets" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.MissingFileYieldsNoPackets" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.MissingFileYieldsNoPackets
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.MissingFileYieldsNoPackets
+[       OK ] InputSourceTest.MissingFileYieldsNoPackets (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.MissingFileYieldsNoPackets" end time: Jul 01 18:47 CEST
+"InputSourceTest.MissingFileYieldsNoPackets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/90 Testing: InputSourceTest.JsonLinesForwardsLinesVerbatim
+26/90 Test: InputSourceTest.JsonLinesForwardsLinesVerbatim
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.JsonLinesForwardsLinesVerbatim" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.JsonLinesForwardsLinesVerbatim" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.JsonLinesForwardsLinesVerbatim
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.JsonLinesForwardsLinesVerbatim
+[       OK ] InputSourceTest.JsonLinesForwardsLinesVerbatim (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.JsonLinesForwardsLinesVerbatim" end time: Jul 01 18:47 CEST
+"InputSourceTest.JsonLinesForwardsLinesVerbatim" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/90 Testing: InputSourceTest.ForEachStreamsEveryPacket
+27/90 Test: InputSourceTest.ForEachStreamsEveryPacket
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=InputSourceTest.ForEachStreamsEveryPacket" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"InputSourceTest.ForEachStreamsEveryPacket" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = InputSourceTest.ForEachStreamsEveryPacket
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InputSourceTest
+[ RUN      ] InputSourceTest.ForEachStreamsEveryPacket
+[       OK ] InputSourceTest.ForEachStreamsEveryPacket (0 ms)
+[----------] 1 test from InputSourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"InputSourceTest.ForEachStreamsEveryPacket" end time: Jul 01 18:47 CEST
+"InputSourceTest.ForEachStreamsEveryPacket" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/90 Testing: TimestampEvaluation.AggregatesSensorsForNominalTimestamp
+28/90 Test: TimestampEvaluation.AggregatesSensorsForNominalTimestamp
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.AggregatesSensorsForNominalTimestamp" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.AggregatesSensorsForNominalTimestamp" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.AggregatesSensorsForNominalTimestamp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.AggregatesSensorsForNominalTimestamp
+[       OK ] TimestampEvaluation.AggregatesSensorsForNominalTimestamp (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.AggregatesSensorsForNominalTimestamp" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.AggregatesSensorsForNominalTimestamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/90 Testing: TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated
+29/90 Test: TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated
+[       OK ] TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.SuppressesNominalWhenAnyRuleViolated" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/90 Testing: TimestampEvaluation.EvaluatesCorrelationAcrossSensors
+30/90 Test: TimestampEvaluation.EvaluatesCorrelationAcrossSensors
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.EvaluatesCorrelationAcrossSensors" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.EvaluatesCorrelationAcrossSensors" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.EvaluatesCorrelationAcrossSensors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.EvaluatesCorrelationAcrossSensors
+[       OK ] TimestampEvaluation.EvaluatesCorrelationAcrossSensors (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.EvaluatesCorrelationAcrossSensors" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.EvaluatesCorrelationAcrossSensors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/90 Testing: TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly
+31/90 Test: TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly
+[       OK ] TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.CorrelationAlarmListsViolatedParentsOnly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/90 Testing: TimestampEvaluation.EvaluatesDistinctTimestampsSeparately
+32/90 Test: TimestampEvaluation.EvaluatesDistinctTimestampsSeparately
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.EvaluatesDistinctTimestampsSeparately" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.EvaluatesDistinctTimestampsSeparately" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.EvaluatesDistinctTimestampsSeparately
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.EvaluatesDistinctTimestampsSeparately
+[       OK ] TimestampEvaluation.EvaluatesDistinctTimestampsSeparately (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.EvaluatesDistinctTimestampsSeparately" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.EvaluatesDistinctTimestampsSeparately" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/90 Testing: TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation
+33/90 Test: TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation
+[       OK ] TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.AndOnlyOneParentFiresIsNominalForCorrelation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/90 Testing: TimestampEvaluation.OrNeitherParentFiresIsNominal
+34/90 Test: TimestampEvaluation.OrNeitherParentFiresIsNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.OrNeitherParentFiresIsNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.OrNeitherParentFiresIsNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.OrNeitherParentFiresIsNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.OrNeitherParentFiresIsNominal
+[       OK ] TimestampEvaluation.OrNeitherParentFiresIsNominal (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.OrNeitherParentFiresIsNominal" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.OrNeitherParentFiresIsNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/90 Testing: TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord
+35/90 Test: TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimestampEvaluation
+[ RUN      ] TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord
+[       OK ] TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord (0 ms)
+[----------] 1 test from TimestampEvaluation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord" end time: Jul 01 18:47 CEST
+"TimestampEvaluation.OrBothParentsFireListsBothSensorsInRecord" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/90 Testing: BatchPipeTest.TryAddReturnsTrueForSameTimestamp
+36/90 Test: BatchPipeTest.TryAddReturnsTrueForSameTimestamp
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=BatchPipeTest.TryAddReturnsTrueForSameTimestamp" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"BatchPipeTest.TryAddReturnsTrueForSameTimestamp" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = BatchPipeTest.TryAddReturnsTrueForSameTimestamp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BatchPipeTest
+[ RUN      ] BatchPipeTest.TryAddReturnsTrueForSameTimestamp
+[       OK ] BatchPipeTest.TryAddReturnsTrueForSameTimestamp (0 ms)
+[----------] 1 test from BatchPipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BatchPipeTest.TryAddReturnsTrueForSameTimestamp" end time: Jul 01 18:47 CEST
+"BatchPipeTest.TryAddReturnsTrueForSameTimestamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/90 Testing: BatchPipeTest.TryAddReturnsFalseOnTimestampChange
+37/90 Test: BatchPipeTest.TryAddReturnsFalseOnTimestampChange
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=BatchPipeTest.TryAddReturnsFalseOnTimestampChange" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"BatchPipeTest.TryAddReturnsFalseOnTimestampChange" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = BatchPipeTest.TryAddReturnsFalseOnTimestampChange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BatchPipeTest
+[ RUN      ] BatchPipeTest.TryAddReturnsFalseOnTimestampChange
+[       OK ] BatchPipeTest.TryAddReturnsFalseOnTimestampChange (0 ms)
+[----------] 1 test from BatchPipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BatchPipeTest.TryAddReturnsFalseOnTimestampChange" end time: Jul 01 18:47 CEST
+"BatchPipeTest.TryAddReturnsFalseOnTimestampChange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/90 Testing: BatchPipeTest.FlushReturnsBatchAndResets
+38/90 Test: BatchPipeTest.FlushReturnsBatchAndResets
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=BatchPipeTest.FlushReturnsBatchAndResets" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"BatchPipeTest.FlushReturnsBatchAndResets" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = BatchPipeTest.FlushReturnsBatchAndResets
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BatchPipeTest
+[ RUN      ] BatchPipeTest.FlushReturnsBatchAndResets
+[       OK ] BatchPipeTest.FlushReturnsBatchAndResets (0 ms)
+[----------] 1 test from BatchPipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BatchPipeTest.FlushReturnsBatchAndResets" end time: Jul 01 18:47 CEST
+"BatchPipeTest.FlushReturnsBatchAndResets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/90 Testing: BatchPipeTest.HasPendingReflectsState
+39/90 Test: BatchPipeTest.HasPendingReflectsState
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=BatchPipeTest.HasPendingReflectsState" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"BatchPipeTest.HasPendingReflectsState" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = BatchPipeTest.HasPendingReflectsState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BatchPipeTest
+[ RUN      ] BatchPipeTest.HasPendingReflectsState
+[       OK ] BatchPipeTest.HasPendingReflectsState (0 ms)
+[----------] 1 test from BatchPipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BatchPipeTest.HasPendingReflectsState" end time: Jul 01 18:47 CEST
+"BatchPipeTest.HasPendingReflectsState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/90 Testing: BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush
+40/90 Test: BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BatchPipeTest
+[ RUN      ] BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush
+[       OK ] BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush (0 ms)
+[----------] 1 test from BatchPipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush" end time: Jul 01 18:47 CEST
+"BatchPipeTest.TryAddSucceedsOnFreshBatchAfterFlush" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/90 Testing: SequentialPipelineTest.NominalTimestampWritesToCsvOnly
+41/90 Test: SequentialPipelineTest.NominalTimestampWritesToCsvOnly
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.NominalTimestampWritesToCsvOnly" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.NominalTimestampWritesToCsvOnly" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.NominalTimestampWritesToCsvOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.NominalTimestampWritesToCsvOnly
+[       OK ] SequentialPipelineTest.NominalTimestampWritesToCsvOnly (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.NominalTimestampWritesToCsvOnly" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.NominalTimestampWritesToCsvOnly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/90 Testing: SequentialPipelineTest.AnomalousTimestampWritesToLogOnly
+42/90 Test: SequentialPipelineTest.AnomalousTimestampWritesToLogOnly
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.AnomalousTimestampWritesToLogOnly" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.AnomalousTimestampWritesToLogOnly" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.AnomalousTimestampWritesToLogOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.AnomalousTimestampWritesToLogOnly
+[       OK ] SequentialPipelineTest.AnomalousTimestampWritesToLogOnly (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.AnomalousTimestampWritesToLogOnly" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.AnomalousTimestampWritesToLogOnly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/90 Testing: SequentialPipelineTest.FlushProcessesLastPendingBatch
+43/90 Test: SequentialPipelineTest.FlushProcessesLastPendingBatch
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.FlushProcessesLastPendingBatch" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.FlushProcessesLastPendingBatch" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.FlushProcessesLastPendingBatch
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.FlushProcessesLastPendingBatch
+[       OK ] SequentialPipelineTest.FlushProcessesLastPendingBatch (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.FlushProcessesLastPendingBatch" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.FlushProcessesLastPendingBatch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/90 Testing: SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce
+44/90 Test: SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce
+[       OK ] SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.MultipleTimestampsEachEvaluatedOnce" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/90 Testing: SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps
+45/90 Test: SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps
+[       OK ] SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.StatefulStateCarriedAcrossTimestamps" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/90 Testing: SequentialPipelineTest.MalformedPacketsAreSkippedSilently
+46/90 Test: SequentialPipelineTest.MalformedPacketsAreSkippedSilently
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineTest.MalformedPacketsAreSkippedSilently" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineTest.MalformedPacketsAreSkippedSilently" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineTest.MalformedPacketsAreSkippedSilently
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineTest
+[ RUN      ] SequentialPipelineTest.MalformedPacketsAreSkippedSilently
+[       OK ] SequentialPipelineTest.MalformedPacketsAreSkippedSilently (0 ms)
+[----------] 1 test from SequentialPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineTest.MalformedPacketsAreSkippedSilently" end time: Jul 01 18:47 CEST
+"SequentialPipelineTest.MalformedPacketsAreSkippedSilently" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/90 Testing: SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms
+47/90 Test: SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms
+[       OK ] SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.NominalCsvProducesValidDataAndNoAlarms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/90 Testing: SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous
+48/90 Test: SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous
+[       OK ] SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.SimpleAlarmCsvFirstNominalSecondAnomalous" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/90 Testing: SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous
+49/90 Test: SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous
+[       OK ] SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.StepJumpUpCsvOnlyThirdTimestampIsAnomalous" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/90 Testing: SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous
+50/90 Test: SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous
+[       OK ] SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.StepDropDownCsvOnlyThirdTimestampIsAnomalous" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/90 Testing: SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove
+51/90 Test: SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove
+[       OK ] SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.StatefulBuildupCsvFiresOnlyAtThirdAbove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/90 Testing: SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated
+52/90 Test: SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated
+[       OK ] SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.MalformedRowsCsvOnlyValidRowsEvaluated" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/90 Testing: SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated
+53/90 Test: SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated
+[       OK ] SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.CorrelationAndCsvFiresOnlyWhenBothParentsViolated" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/90 Testing: SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated
+54/90 Test: SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SequentialPipelineCsvTest
+[ RUN      ] SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated
+[       OK ] SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated (0 ms)
+[----------] 1 test from SequentialPipelineCsvTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated" end time: Jul 01 18:47 CEST
+"SequentialPipelineCsvTest.CorrelationOrCsvFiresWhenEitherParentViolated" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/90 Testing: SensorConfig.ParsesSensorsAndSpacecraftId
+55/90 Test: SensorConfig.ParsesSensorsAndSpacecraftId
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.ParsesSensorsAndSpacecraftId" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.ParsesSensorsAndSpacecraftId" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.ParsesSensorsAndSpacecraftId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.ParsesSensorsAndSpacecraftId
+[       OK ] SensorConfig.ParsesSensorsAndSpacecraftId (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.ParsesSensorsAndSpacecraftId" end time: Jul 01 18:47 CEST
+"SensorConfig.ParsesSensorsAndSpacecraftId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/90 Testing: SensorConfig.StripsQuotesFromValues
+56/90 Test: SensorConfig.StripsQuotesFromValues
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.StripsQuotesFromValues" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.StripsQuotesFromValues" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.StripsQuotesFromValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.StripsQuotesFromValues
+[       OK ] SensorConfig.StripsQuotesFromValues (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.StripsQuotesFromValues" end time: Jul 01 18:47 CEST
+"SensorConfig.StripsQuotesFromValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/90 Testing: SensorConfig.MembershipHelpers
+57/90 Test: SensorConfig.MembershipHelpers
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.MembershipHelpers" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.MembershipHelpers" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.MembershipHelpers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.MembershipHelpers
+[       OK ] SensorConfig.MembershipHelpers (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.MembershipHelpers" end time: Jul 01 18:47 CEST
+"SensorConfig.MembershipHelpers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/90 Testing: SensorConfig.IgnoresBlankLinesAndComments
+58/90 Test: SensorConfig.IgnoresBlankLinesAndComments
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.IgnoresBlankLinesAndComments" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.IgnoresBlankLinesAndComments" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.IgnoresBlankLinesAndComments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.IgnoresBlankLinesAndComments
+[       OK ] SensorConfig.IgnoresBlankLinesAndComments (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.IgnoresBlankLinesAndComments" end time: Jul 01 18:47 CEST
+"SensorConfig.IgnoresBlankLinesAndComments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/90 Testing: SensorConfig.EmptyContentYieldsEmptyConfig
+59/90 Test: SensorConfig.EmptyContentYieldsEmptyConfig
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.EmptyContentYieldsEmptyConfig" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.EmptyContentYieldsEmptyConfig" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.EmptyContentYieldsEmptyConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.EmptyContentYieldsEmptyConfig
+[       OK ] SensorConfig.EmptyContentYieldsEmptyConfig (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.EmptyContentYieldsEmptyConfig" end time: Jul 01 18:47 CEST
+"SensorConfig.EmptyContentYieldsEmptyConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/90 Testing: SensorConfig.MissingFileReturnsFalse
+60/90 Test: SensorConfig.MissingFileReturnsFalse
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.MissingFileReturnsFalse" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.MissingFileReturnsFalse" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.MissingFileReturnsFalse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.MissingFileReturnsFalse
+[       OK ] SensorConfig.MissingFileReturnsFalse (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.MissingFileReturnsFalse" end time: Jul 01 18:47 CEST
+"SensorConfig.MissingFileReturnsFalse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/90 Testing: SensorConfig.ParsesBundledExampleManifest
+61/90 Test: SensorConfig.ParsesBundledExampleManifest
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SensorConfig.ParsesBundledExampleManifest" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SensorConfig.ParsesBundledExampleManifest" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SensorConfig.ParsesBundledExampleManifest
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorConfig
+[ RUN      ] SensorConfig.ParsesBundledExampleManifest
+[       OK ] SensorConfig.ParsesBundledExampleManifest (0 ms)
+[----------] 1 test from SensorConfig (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorConfig.ParsesBundledExampleManifest" end time: Jul 01 18:47 CEST
+"SensorConfig.ParsesBundledExampleManifest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/90 Testing: RuleFromJson.ParsesSimpleRule
+62/90 Test: RuleFromJson.ParsesSimpleRule
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.ParsesSimpleRule" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.ParsesSimpleRule" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.ParsesSimpleRule
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.ParsesSimpleRule
+[       OK ] RuleFromJson.ParsesSimpleRule (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.ParsesSimpleRule" end time: Jul 01 18:47 CEST
+"RuleFromJson.ParsesSimpleRule" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/90 Testing: RuleFromJson.ParsesStatefulRule
+63/90 Test: RuleFromJson.ParsesStatefulRule
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.ParsesStatefulRule" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.ParsesStatefulRule" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.ParsesStatefulRule
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.ParsesStatefulRule
+[       OK ] RuleFromJson.ParsesStatefulRule (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.ParsesStatefulRule" end time: Jul 01 18:47 CEST
+"RuleFromJson.ParsesStatefulRule" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/90 Testing: RuleFromJson.StatefulWithoutConsecutiveIsRejected
+64/90 Test: RuleFromJson.StatefulWithoutConsecutiveIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.StatefulWithoutConsecutiveIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.StatefulWithoutConsecutiveIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.StatefulWithoutConsecutiveIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.StatefulWithoutConsecutiveIsRejected
+[       OK ] RuleFromJson.StatefulWithoutConsecutiveIsRejected (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.StatefulWithoutConsecutiveIsRejected" end time: Jul 01 18:47 CEST
+"RuleFromJson.StatefulWithoutConsecutiveIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/90 Testing: RuleFromJson.ParsesCorrelationRuleWithKnownParents
+65/90 Test: RuleFromJson.ParsesCorrelationRuleWithKnownParents
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.ParsesCorrelationRuleWithKnownParents" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.ParsesCorrelationRuleWithKnownParents" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.ParsesCorrelationRuleWithKnownParents
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.ParsesCorrelationRuleWithKnownParents
+[       OK ] RuleFromJson.ParsesCorrelationRuleWithKnownParents (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.ParsesCorrelationRuleWithKnownParents" end time: Jul 01 18:47 CEST
+"RuleFromJson.ParsesCorrelationRuleWithKnownParents" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/90 Testing: RuleFromJson.CorrelationWithUnknownParentIsRejected
+66/90 Test: RuleFromJson.CorrelationWithUnknownParentIsRejected
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.CorrelationWithUnknownParentIsRejected" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.CorrelationWithUnknownParentIsRejected" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.CorrelationWithUnknownParentIsRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.CorrelationWithUnknownParentIsRejected
+[       OK ] RuleFromJson.CorrelationWithUnknownParentIsRejected (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.CorrelationWithUnknownParentIsRejected" end time: Jul 01 18:47 CEST
+"RuleFromJson.CorrelationWithUnknownParentIsRejected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/90 Testing: RuleFromJson.RejectsMalformedRules
+67/90 Test: RuleFromJson.RejectsMalformedRules
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=RuleFromJson.RejectsMalformedRules" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"RuleFromJson.RejectsMalformedRules" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleFromJson.RejectsMalformedRules
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleFromJson
+[ RUN      ] RuleFromJson.RejectsMalformedRules
+[       OK ] RuleFromJson.RejectsMalformedRules (0 ms)
+[----------] 1 test from RuleFromJson (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RuleFromJson.RejectsMalformedRules" end time: Jul 01 18:47 CEST
+"RuleFromJson.RejectsMalformedRules" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/90 Testing: LoadRules.LoadsBundledExampleRules
+68/90 Test: LoadRules.LoadsBundledExampleRules
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=LoadRules.LoadsBundledExampleRules" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"LoadRules.LoadsBundledExampleRules" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LoadRules.LoadsBundledExampleRules
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoadRules
+[ RUN      ] LoadRules.LoadsBundledExampleRules
+[       OK ] LoadRules.LoadsBundledExampleRules (0 ms)
+[----------] 1 test from LoadRules (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoadRules.LoadsBundledExampleRules" end time: Jul 01 18:47 CEST
+"LoadRules.LoadsBundledExampleRules" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/90 Testing: LoadRules.MissingFileReturnsFalse
+69/90 Test: LoadRules.MissingFileReturnsFalse
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=LoadRules.MissingFileReturnsFalse" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"LoadRules.MissingFileReturnsFalse" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LoadRules.MissingFileReturnsFalse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoadRules
+[ RUN      ] LoadRules.MissingFileReturnsFalse
+[       OK ] LoadRules.MissingFileReturnsFalse (0 ms)
+[----------] 1 test from LoadRules (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoadRules.MissingFileReturnsFalse" end time: Jul 01 18:47 CEST
+"LoadRules.MissingFileReturnsFalse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/90 Testing: SimpleRule.LessFiresBelowThreshold
+70/90 Test: SimpleRule.LessFiresBelowThreshold
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SimpleRule.LessFiresBelowThreshold" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SimpleRule.LessFiresBelowThreshold" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SimpleRule.LessFiresBelowThreshold
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimpleRule
+[ RUN      ] SimpleRule.LessFiresBelowThreshold
+[       OK ] SimpleRule.LessFiresBelowThreshold (0 ms)
+[----------] 1 test from SimpleRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimpleRule.LessFiresBelowThreshold" end time: Jul 01 18:47 CEST
+"SimpleRule.LessFiresBelowThreshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/90 Testing: SimpleRule.BoundaryValueIsNominalForBothOperators
+71/90 Test: SimpleRule.BoundaryValueIsNominalForBothOperators
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SimpleRule.BoundaryValueIsNominalForBothOperators" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SimpleRule.BoundaryValueIsNominalForBothOperators" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SimpleRule.BoundaryValueIsNominalForBothOperators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimpleRule
+[ RUN      ] SimpleRule.BoundaryValueIsNominalForBothOperators
+[       OK ] SimpleRule.BoundaryValueIsNominalForBothOperators (0 ms)
+[----------] 1 test from SimpleRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimpleRule.BoundaryValueIsNominalForBothOperators" end time: Jul 01 18:47 CEST
+"SimpleRule.BoundaryValueIsNominalForBothOperators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/90 Testing: SimpleRule.WrongSensorIsAlwaysNominal
+72/90 Test: SimpleRule.WrongSensorIsAlwaysNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=SimpleRule.WrongSensorIsAlwaysNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"SimpleRule.WrongSensorIsAlwaysNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SimpleRule.WrongSensorIsAlwaysNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimpleRule
+[ RUN      ] SimpleRule.WrongSensorIsAlwaysNominal
+[       OK ] SimpleRule.WrongSensorIsAlwaysNominal (0 ms)
+[----------] 1 test from SimpleRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimpleRule.WrongSensorIsAlwaysNominal" end time: Jul 01 18:47 CEST
+"SimpleRule.WrongSensorIsAlwaysNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/90 Testing: StepDifferenceRule.FirstEvaluationIsAlwaysNominal
+73/90 Test: StepDifferenceRule.FirstEvaluationIsAlwaysNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.FirstEvaluationIsAlwaysNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.FirstEvaluationIsAlwaysNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.FirstEvaluationIsAlwaysNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.FirstEvaluationIsAlwaysNominal
+[       OK ] StepDifferenceRule.FirstEvaluationIsAlwaysNominal (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.FirstEvaluationIsAlwaysNominal" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.FirstEvaluationIsAlwaysNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/90 Testing: StepDifferenceRule.GreaterFiresOnLargeUpwardJump
+74/90 Test: StepDifferenceRule.GreaterFiresOnLargeUpwardJump
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.GreaterFiresOnLargeUpwardJump" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.GreaterFiresOnLargeUpwardJump" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.GreaterFiresOnLargeUpwardJump
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.GreaterFiresOnLargeUpwardJump
+[       OK ] StepDifferenceRule.GreaterFiresOnLargeUpwardJump (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.GreaterFiresOnLargeUpwardJump" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.GreaterFiresOnLargeUpwardJump" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/90 Testing: StepDifferenceRule.GreaterNominalOnJumpBelowThreshold
+75/90 Test: StepDifferenceRule.GreaterNominalOnJumpBelowThreshold
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.GreaterNominalOnJumpBelowThreshold" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.GreaterNominalOnJumpBelowThreshold" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.GreaterNominalOnJumpBelowThreshold
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.GreaterNominalOnJumpBelowThreshold
+[       OK ] StepDifferenceRule.GreaterNominalOnJumpBelowThreshold (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.GreaterNominalOnJumpBelowThreshold" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.GreaterNominalOnJumpBelowThreshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/90 Testing: StepDifferenceRule.GreaterExactlyAtThresholdIsNominal
+76/90 Test: StepDifferenceRule.GreaterExactlyAtThresholdIsNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.GreaterExactlyAtThresholdIsNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.GreaterExactlyAtThresholdIsNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.GreaterExactlyAtThresholdIsNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.GreaterExactlyAtThresholdIsNominal
+[       OK ] StepDifferenceRule.GreaterExactlyAtThresholdIsNominal (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.GreaterExactlyAtThresholdIsNominal" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.GreaterExactlyAtThresholdIsNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/90 Testing: StepDifferenceRule.LessFiresOnLargeDownwardDrop
+77/90 Test: StepDifferenceRule.LessFiresOnLargeDownwardDrop
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.LessFiresOnLargeDownwardDrop" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.LessFiresOnLargeDownwardDrop" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.LessFiresOnLargeDownwardDrop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.LessFiresOnLargeDownwardDrop
+[       OK ] StepDifferenceRule.LessFiresOnLargeDownwardDrop (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.LessFiresOnLargeDownwardDrop" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.LessFiresOnLargeDownwardDrop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/90 Testing: StepDifferenceRule.LessNominalOnSmallDrop
+78/90 Test: StepDifferenceRule.LessNominalOnSmallDrop
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.LessNominalOnSmallDrop" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.LessNominalOnSmallDrop" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.LessNominalOnSmallDrop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.LessNominalOnSmallDrop
+[       OK ] StepDifferenceRule.LessNominalOnSmallDrop (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.LessNominalOnSmallDrop" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.LessNominalOnSmallDrop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/90 Testing: StepDifferenceRule.LessExactlyAtThresholdIsNominal
+79/90 Test: StepDifferenceRule.LessExactlyAtThresholdIsNominal
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.LessExactlyAtThresholdIsNominal" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.LessExactlyAtThresholdIsNominal" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.LessExactlyAtThresholdIsNominal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.LessExactlyAtThresholdIsNominal
+[       OK ] StepDifferenceRule.LessExactlyAtThresholdIsNominal (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.LessExactlyAtThresholdIsNominal" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.LessExactlyAtThresholdIsNominal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/90 Testing: StepDifferenceRule.LessNominalOnUpwardMove
+80/90 Test: StepDifferenceRule.LessNominalOnUpwardMove
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.LessNominalOnUpwardMove" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.LessNominalOnUpwardMove" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.LessNominalOnUpwardMove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.LessNominalOnUpwardMove
+[       OK ] StepDifferenceRule.LessNominalOnUpwardMove (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.LessNominalOnUpwardMove" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.LessNominalOnUpwardMove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/90 Testing: StepDifferenceRule.GreaterNominalOnDownwardMove
+81/90 Test: StepDifferenceRule.GreaterNominalOnDownwardMove
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.GreaterNominalOnDownwardMove" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.GreaterNominalOnDownwardMove" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.GreaterNominalOnDownwardMove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.GreaterNominalOnDownwardMove
+[       OK ] StepDifferenceRule.GreaterNominalOnDownwardMove (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.GreaterNominalOnDownwardMove" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.GreaterNominalOnDownwardMove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/90 Testing: StepDifferenceRule.PrevValueUpdatesAfterEachCall
+82/90 Test: StepDifferenceRule.PrevValueUpdatesAfterEachCall
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.PrevValueUpdatesAfterEachCall" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.PrevValueUpdatesAfterEachCall" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.PrevValueUpdatesAfterEachCall
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.PrevValueUpdatesAfterEachCall
+[       OK ] StepDifferenceRule.PrevValueUpdatesAfterEachCall (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.PrevValueUpdatesAfterEachCall" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.PrevValueUpdatesAfterEachCall" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/90 Testing: StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev
+83/90 Test: StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StepDifferenceRule
+[ RUN      ] StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev
+[       OK ] StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev (0 ms)
+[----------] 1 test from StepDifferenceRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev" end time: Jul 01 18:47 CEST
+"StepDifferenceRule.WrongSensorNeitherEvaluatesNorSetsPrev" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/90 Testing: StatefulRule.FiresExactlyAtNthConsecutiveMeasurement
+84/90 Test: StatefulRule.FiresExactlyAtNthConsecutiveMeasurement
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.FiresExactlyAtNthConsecutiveMeasurement" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.FiresExactlyAtNthConsecutiveMeasurement" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.FiresExactlyAtNthConsecutiveMeasurement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.FiresExactlyAtNthConsecutiveMeasurement
+[       OK ] StatefulRule.FiresExactlyAtNthConsecutiveMeasurement (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.FiresExactlyAtNthConsecutiveMeasurement" end time: Jul 01 18:47 CEST
+"StatefulRule.FiresExactlyAtNthConsecutiveMeasurement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/90 Testing: StatefulRule.DoesNotFireBeforeNthConsecutive
+85/90 Test: StatefulRule.DoesNotFireBeforeNthConsecutive
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.DoesNotFireBeforeNthConsecutive" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.DoesNotFireBeforeNthConsecutive" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.DoesNotFireBeforeNthConsecutive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.DoesNotFireBeforeNthConsecutive
+[       OK ] StatefulRule.DoesNotFireBeforeNthConsecutive (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.DoesNotFireBeforeNthConsecutive" end time: Jul 01 18:47 CEST
+"StatefulRule.DoesNotFireBeforeNthConsecutive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/90 Testing: StatefulRule.FiresOnlyOncePerUninterruptedStreak
+86/90 Test: StatefulRule.FiresOnlyOncePerUninterruptedStreak
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.FiresOnlyOncePerUninterruptedStreak" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.FiresOnlyOncePerUninterruptedStreak" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.FiresOnlyOncePerUninterruptedStreak
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.FiresOnlyOncePerUninterruptedStreak
+[       OK ] StatefulRule.FiresOnlyOncePerUninterruptedStreak (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.FiresOnlyOncePerUninterruptedStreak" end time: Jul 01 18:47 CEST
+"StatefulRule.FiresOnlyOncePerUninterruptedStreak" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/90 Testing: StatefulRule.ResetsCountWhenThresholdNotMet
+87/90 Test: StatefulRule.ResetsCountWhenThresholdNotMet
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.ResetsCountWhenThresholdNotMet" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.ResetsCountWhenThresholdNotMet" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.ResetsCountWhenThresholdNotMet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.ResetsCountWhenThresholdNotMet
+[       OK ] StatefulRule.ResetsCountWhenThresholdNotMet (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.ResetsCountWhenThresholdNotMet" end time: Jul 01 18:47 CEST
+"StatefulRule.ResetsCountWhenThresholdNotMet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/90 Testing: StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold
+88/90 Test: StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold
+[       OK ] StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold" end time: Jul 01 18:47 CEST
+"StatefulRule.LessOperatorFiresWhenNConsecutivelyBelowThreshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/90 Testing: StatefulRule.ConsecutiveOfOneFiresOnFirstViolation
+89/90 Test: StatefulRule.ConsecutiveOfOneFiresOnFirstViolation
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.ConsecutiveOfOneFiresOnFirstViolation" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.ConsecutiveOfOneFiresOnFirstViolation" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.ConsecutiveOfOneFiresOnFirstViolation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.ConsecutiveOfOneFiresOnFirstViolation
+[       OK ] StatefulRule.ConsecutiveOfOneFiresOnFirstViolation (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.ConsecutiveOfOneFiresOnFirstViolation" end time: Jul 01 18:47 CEST
+"StatefulRule.ConsecutiveOfOneFiresOnFirstViolation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/90 Testing: StatefulRule.WrongSensorIsNominalAndCountUnchanged
+90/90 Test: StatefulRule.WrongSensorIsNominalAndCountUnchanged
+Command: "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests" "--gtest_filter=StatefulRule.WrongSensorIsNominalAndCountUnchanged" "--gtest_also_run_disabled_tests"
+Directory: /Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp
+"StatefulRule.WrongSensorIsNominalAndCountUnchanged" start time: Jul 01 18:47 CEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250910-5249-qce8ci/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = StatefulRule.WrongSensorIsNominalAndCountUnchanged
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StatefulRule
+[ RUN      ] StatefulRule.WrongSensorIsNominalAndCountUnchanged
+[       OK ] StatefulRule.WrongSensorIsNominalAndCountUnchanged (0 ms)
+[----------] 1 test from StatefulRule (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"StatefulRule.WrongSensorIsNominalAndCountUnchanged" end time: Jul 01 18:47 CEST
+"StatefulRule.WrongSensorIsNominalAndCountUnchanged" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 01 18:47 CEST

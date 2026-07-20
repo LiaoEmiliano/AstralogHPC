@@ -1,0 +1,5 @@
+if(EXISTS "/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests[1]_tests.cmake")
+  include("/Users/sz/Desktop/Mi/Software4HPC/astralog/build/tests/cpp/astralog_tests[1]_tests.cmake")
+else()
+  add_test(astralog_tests_NOT_BUILT astralog_tests_NOT_BUILT)
+endif()

@@ -1,0 +1,546 @@
+{
+  "tests": 90,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "MeasurementFromJson",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "ValidPacketIsParsed",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 22
+        },
+        {
+          "name": "IntegerValueIsAccepted",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 32
+        },
+        {
+          "name": "MissingMandatoryFieldIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 41
+        },
+        {
+          "name": "NonNumericValueIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 48
+        },
+        {
+          "name": "NonStringSensorIdIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 55
+        },
+        {
+          "name": "EmptyMandatoryStringIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "name": "MeasurementIsValid",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FullyPopulatedIsValid",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 69
+        },
+        {
+          "name": "EmptyFieldsAreInvalid",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "name": "MeasurementBatch",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "DefaultIsEmpty",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 82
+        },
+        {
+          "name": "AddStoresColumnsInOrder",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 89
+        },
+        {
+          "name": "IsFullRespectsCapacity",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 107
+        },
+        {
+          "name": "ClearResetsState",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_data.cpp",
+          "line": 117
+        }
+      ]
+    },
+    {
+      "name": "IoSinkTest",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "CsvSinkWritesAggregatedNominalLine",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 48
+        },
+        {
+          "name": "CsvSinkWritesSingleSensorNominalLine",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 59
+        },
+        {
+          "name": "CsvSinkAppendsAcrossFlushes",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 69
+        },
+        {
+          "name": "LogSinkWritesAnomalyLineWithPriority",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 79
+        },
+        {
+          "name": "LogSinkWritesCorrelationAnomalyLine",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 90
+        },
+        {
+          "name": "LogSinkDeduplicatesSameTimestampAndRule",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 104
+        },
+        {
+          "name": "LogSinkIgnoresNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 116
+        },
+        {
+          "name": "FlushOnEmptyBufferDoesNotThrow",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_io.cpp",
+          "line": 126
+        }
+      ]
+    },
+    {
+      "name": "InputSourceTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "CsvSkipsHeaderAndParsesRows",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 36
+        },
+        {
+          "name": "CsvKeepsNonNumericValueAsString",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 57
+        },
+        {
+          "name": "CsvShortRowOmitsMissingFields",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 75
+        },
+        {
+          "name": "CsvSkipsBlankLines",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 94
+        },
+        {
+          "name": "MissingFileYieldsNoPackets",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 108
+        },
+        {
+          "name": "JsonLinesForwardsLinesVerbatim",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 114
+        },
+        {
+          "name": "ForEachStreamsEveryPacket",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_input.cpp",
+          "line": 130
+        }
+      ]
+    },
+    {
+      "name": "TimestampEvaluation",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "AggregatesSensorsForNominalTimestamp",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 33
+        },
+        {
+          "name": "SuppressesNominalWhenAnyRuleViolated",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 55
+        },
+        {
+          "name": "EvaluatesCorrelationAcrossSensors",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 107
+        },
+        {
+          "name": "CorrelationAlarmListsViolatedParentsOnly",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 160
+        },
+        {
+          "name": "EvaluatesDistinctTimestampsSeparately",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 206
+        },
+        {
+          "name": "AndOnlyOneParentFiresIsNominalForCorrelation",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 277
+        },
+        {
+          "name": "OrNeitherParentFiresIsNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 315
+        },
+        {
+          "name": "OrBothParentsFireListsBothSensorsInRecord",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 350
+        }
+      ]
+    },
+    {
+      "name": "BatchPipeTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "TryAddReturnsTrueForSameTimestamp",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 230
+        },
+        {
+          "name": "TryAddReturnsFalseOnTimestampChange",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 238
+        },
+        {
+          "name": "FlushReturnsBatchAndResets",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 245
+        },
+        {
+          "name": "HasPendingReflectsState",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 256
+        },
+        {
+          "name": "TryAddSucceedsOnFreshBatchAfterFlush",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 265
+        }
+      ]
+    },
+    {
+      "name": "SequentialPipelineTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "NominalTimestampWritesToCsvOnly",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 477
+        },
+        {
+          "name": "AnomalousTimestampWritesToLogOnly",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 487
+        },
+        {
+          "name": "FlushProcessesLastPendingBatch",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 497
+        },
+        {
+          "name": "MultipleTimestampsEachEvaluatedOnce",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 507
+        },
+        {
+          "name": "StatefulStateCarriedAcrossTimestamps",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 519
+        },
+        {
+          "name": "MalformedPacketsAreSkippedSilently",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 532
+        }
+      ]
+    },
+    {
+      "name": "SequentialPipelineCsvTest",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "NominalCsvProducesValidDataAndNoAlarms",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 558
+        },
+        {
+          "name": "SimpleAlarmCsvFirstNominalSecondAnomalous",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 570
+        },
+        {
+          "name": "StepJumpUpCsvOnlyThirdTimestampIsAnomalous",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 583
+        },
+        {
+          "name": "StepDropDownCsvOnlyThirdTimestampIsAnomalous",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 605
+        },
+        {
+          "name": "StatefulBuildupCsvFiresOnlyAtThirdAbove",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 627
+        },
+        {
+          "name": "MalformedRowsCsvOnlyValidRowsEvaluated",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 642
+        },
+        {
+          "name": "CorrelationAndCsvFiresOnlyWhenBothParentsViolated",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 659
+        },
+        {
+          "name": "CorrelationOrCsvFiresWhenEitherParentViolated",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_pipeline.cpp",
+          "line": 704
+        }
+      ]
+    },
+    {
+      "name": "SensorConfig",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "ParsesSensorsAndSpacecraftId",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 27
+        },
+        {
+          "name": "StripsQuotesFromValues",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 40
+        },
+        {
+          "name": "MembershipHelpers",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 49
+        },
+        {
+          "name": "IgnoresBlankLinesAndComments",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 58
+        },
+        {
+          "name": "EmptyContentYieldsEmptyConfig",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 75
+        },
+        {
+          "name": "MissingFileReturnsFalse",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 82
+        },
+        {
+          "name": "ParsesBundledExampleManifest",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_sensors.cpp",
+          "line": 88
+        }
+      ]
+    },
+    {
+      "name": "RuleFromJson",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "ParsesSimpleRule",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 28
+        },
+        {
+          "name": "ParsesStatefulRule",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 45
+        },
+        {
+          "name": "StatefulWithoutConsecutiveIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 59
+        },
+        {
+          "name": "ParsesCorrelationRuleWithKnownParents",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 67
+        },
+        {
+          "name": "CorrelationWithUnknownParentIsRejected",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 93
+        },
+        {
+          "name": "RejectsMalformedRules",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "name": "LoadRules",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "LoadsBundledExampleRules",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 131
+        },
+        {
+          "name": "MissingFileReturnsFalse",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "name": "SimpleRule",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "LessFiresBelowThreshold",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 145
+        },
+        {
+          "name": "BoundaryValueIsNominalForBothOperators",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 157
+        },
+        {
+          "name": "WrongSensorIsAlwaysNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 177
+        }
+      ]
+    },
+    {
+      "name": "StepDifferenceRule",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "FirstEvaluationIsAlwaysNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 190
+        },
+        {
+          "name": "GreaterFiresOnLargeUpwardJump",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 202
+        },
+        {
+          "name": "GreaterNominalOnJumpBelowThreshold",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 215
+        },
+        {
+          "name": "GreaterExactlyAtThresholdIsNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 228
+        },
+        {
+          "name": "LessFiresOnLargeDownwardDrop",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 241
+        },
+        {
+          "name": "LessNominalOnSmallDrop",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 254
+        },
+        {
+          "name": "LessExactlyAtThresholdIsNominal",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 267
+        },
+        {
+          "name": "LessNominalOnUpwardMove",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 280
+        },
+        {
+          "name": "GreaterNominalOnDownwardMove",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 293
+        },
+        {
+          "name": "PrevValueUpdatesAfterEachCall",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 306
+        },
+        {
+          "name": "WrongSensorNeitherEvaluatesNorSetsPrev",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 320
+        }
+      ]
+    },
+    {
+      "name": "StatefulRule",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "FiresExactlyAtNthConsecutiveMeasurement",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 338
+        },
+        {
+          "name": "DoesNotFireBeforeNthConsecutive",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 353
+        },
+        {
+          "name": "FiresOnlyOncePerUninterruptedStreak",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 368
+        },
+        {
+          "name": "ResetsCountWhenThresholdNotMet",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 387
+        },
+        {
+          "name": "LessOperatorFiresWhenNConsecutivelyBelowThreshold",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 405
+        },
+        {
+          "name": "ConsecutiveOfOneFiresOnFirstViolation",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 418
+        },
+        {
+          "name": "WrongSensorIsNominalAndCountUnchanged",
+          "file": "\/Users\/sz\/Desktop\/Mi\/Software4HPC\/astralog\/tests\/cpp\/test_rules.cpp",
+          "line": 430
+        }
+      ]
+    }
+  ]
+}

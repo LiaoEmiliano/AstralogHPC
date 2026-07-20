@@ -1,0 +1,85 @@
+# Singularity/Apptainer definition for the AstraLog-HPC telemetry processor.
+#
+# Build from the repository root (paths in %files are relative to CWD):
+#   singularity build --fakeroot astralog.sif container/astralog.def
+# or, with sudo:
+#   sudo singularity build astralog.sif container/astralog.def
+#
+# Run:
+#   singularity run astralog.sif --sensors sensors.yaml --rules rules.json --input data.csv
+#   singularity exec astralog.sif astralog-seq --sensors ... --rules ... --input data.csv
+#   singularity exec astralog.sif astralog-omp --sensors ... --rules ... --input data.csv
+#   singularity exec astralog.sif astralog-omp --sensors ... --rules ... --input data.csv
+
+Bootstrap: docker
+From: ubuntu:24.04
+
+%labels
+    org.label-schema.name AstraLog-HPC
+    org.label-schema.description ESA AstraLog telemetry rule processor
+    org.label-schema.version 1.0
+
+%help
+    AstraLog-HPC processes spacecraft telemetry JSON lines and writes
+    valid_data.csv (nominal) and alarms.log (rule violations).
+
+    Examples:
+      singularity run astralog.sif --sensors /data/sensors.yaml \
+        --rules /data/rules.json --input /data/telemetry.jsonl
+
+      singularity exec --bind $PWD:/work astralog.sif \
+        --input /work/data.csv
+
+      # OpenMP parallel rule evaluation (same outputs as astralog-seq):
+      OMP_NUM_THREADS=4 singularity exec --bind $PWD:/work astralog.sif \
+        astralog-omp --sensors /work/sensors.yaml --rules /work/rules.json \
+        --input /work/data.csv
+
+    Bind-mount host directories so input configs and output files are visible
+    outside the container. Output defaults to valid_data.csv and alarms.log in
+    the current working directory. astralog-omp uses OpenMP (libgomp); set
+    OMP_NUM_THREADS to control thread count.
+    the current working directory.
+
+%environment
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+    export PATH=/opt/astralog/bin:${PATH}
+
+%files
+    CMakeLists.txt          /opt/astralog/CMakeLists.txt
+    include                 /opt/astralog/include
+    src                     /opt/astralog/src
+
+%post
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get update
+    apt-get install -y --no-install-recommends \
+        build-essential \
+        ca-certificates \
+        cmake \
+        g++ \
+        libgomp1 \
+        libopenmpi-dev \
+        nlohmann-json3-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+    mkdir -p /opt/astralog/bin
+
+    cmake -S /opt/astralog -B /opt/astralog/build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DASTRALOG_BUILD_TESTS=OFF
+    cmake --build /opt/astralog/build -j"$(nproc)"
+    install -m 0755 /opt/astralog/build/astralog-omp /opt/astralog/bin/astralog-omp
+    install -m 0755 /opt/astralog/build/astralog-seq /opt/astralog/bin/astralog-seq
+
+    # Drop build tree to keep the image smaller.
+    rm -rf /opt/astralog/build
+
+%runscript
+    exec /opt/astralog/bin/astralog-seq "$@"
+
+%test
+    test -x /opt/astralog/bin/astralog-omp
+    ldd /opt/astralog/bin/astralog-omp | grep -q libgomp
+    test -x /opt/astralog/bin/astralog-seq

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libastralog_core.a CMakeFiles/astralog_core.dir/src/astralog.cpp.o CMakeFiles/astralog_core.dir/src/astralog_data.cpp.o CMakeFiles/astralog_core.dir/src/astralog_rules.cpp.o CMakeFiles/astralog_core.dir/src/astralog_pipeline.cpp.o CMakeFiles/astralog_core.dir/src/astralog_io.cpp.o CMakeFiles/astralog_core.dir/src/astralog_input.cpp.o CMakeFiles/astralog_core.dir/src/astralog_sensors.cpp.o CMakeFiles/astralog_core.dir/src/astralog_system_initializer.cpp.o
+/usr/bin/ranlib libastralog_core.a
